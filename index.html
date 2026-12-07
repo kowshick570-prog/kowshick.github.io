@@ -6,10 +6,10 @@
 <title>Kowshick K – EEE Engineer & Builder</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1220;--card:#121b2e;--ink:#eef1f6;--mute:#9aa6b8;--line:#223049;--sig:#ffc400;--cy:#22d3ee;--on-sig:#0b1220;
+:root{--bg:#000;--card:#0d0d0d;--ink:#fafafa;--mute:#a3a3a3;--line:#2a2a2a;--sig:#fff;--cy:#d4d4d4;--on-sig:#000;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7f9;--card:#fff;--ink:#0e1626;--mute:#556070;--line:#e1e5ea;--cy:#0e7490}}
-:root[data-theme="light"]{--bg:#f6f7f9;--card:#fff;--ink:#0e1626;--mute:#556070;--line:#e1e5ea;--cy:#0e7490}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff;--card:#f6f6f6;--ink:#000;--mute:#555;--line:#e0e0e0;--sig:#000;--cy:#333;--on-sig:#fff}}
+:root[data-theme="light"]{--bg:#fff;--card:#f6f6f6;--ink:#000;--mute:#555;--line:#e0e0e0;--sig:#000;--cy:#333;--on-sig:#fff}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 "IBM Plex Sans",system-ui,sans-serif}
@@ -28,10 +28,10 @@ nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--sig)}
 
 .hero{padding:72px 0 64px;position:relative;overflow:hidden;
 background-image:linear-gradient(rgba(127,140,160,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(127,140,160,.08) 1px,transparent 1px);background-size:44px 44px}
-.hero::after{content:"";position:absolute;right:-140px;top:-100px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,0,.2),transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;right:-140px;top:-100px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.1),transparent 65%);pointer-events:none}
 .hero .in{position:relative;z-index:1;max-width:780px}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.9rem;color:var(--mute);background:var(--card)}
-.pill b{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px rgba(127,127,127,.25)}
 .hero h1{font-size:clamp(2.8rem,10vw,5.4rem);font-weight:800;letter-spacing:-.03em;margin:22px 0 10px}
 .hero h1 span{color:var(--sig)}
 .role{font:600 clamp(1rem,3vw,1.3rem) Sora,sans-serif;color:var(--cy)}
@@ -61,7 +61,7 @@ section{padding:84px 0 0}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 .card h3{font-size:1.1rem;font-weight:600;margin-bottom:8px}
 .card p{margin:0;color:var(--mute);font-size:.97rem}
-.ico{font-size:1.7rem;line-height:1;margin-bottom:12px}
+.ico{font-size:1.7rem;line-height:1;margin-bottom:12px;filter:grayscale(1)}
 
 .job{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--sig);border-radius:14px;padding:22px 24px;margin-bottom:16px}
 .job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
@@ -73,9 +73,7 @@ section{padding:84px 0 0}
 .proj{display:flex;flex-direction:column}
 .proj .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .proj .meta .ico{margin:0}
-.win{display:inline-block;margin:0 0 10px;padding:3px 11px;border-radius:99px;background:rgba(255,196,0,.16);color:var(--sig);font-size:.84rem;font-weight:500}
-:root[data-theme="light"] .win{color:#8a6b00}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .win{color:#8a6b00}}
+.win{display:inline-block;margin:0 0 10px;padding:3px 11px;border-radius:99px;background:rgba(127,127,127,.18);color:var(--ink);font-size:.84rem;font-weight:500}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:16px}
 .tag{padding:3px 11px;border-radius:7px;border:1px solid var(--line);font-size:.8rem;color:var(--mute)}
 .mets{display:flex;flex-wrap:wrap;gap:6px 26px;margin:6px 0 12px}
