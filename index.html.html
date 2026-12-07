@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kowshick K – EEE Engineer & Builder</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--ink:#eef1f6;--mute:#9aa6b8;--line:#223049;--sig:#ffc400;--cy:#22d3ee;--on-sig:#0b1220;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7f9;--card:#fff;--ink:#0e1626;--mute:#556070;--line:#e1e5ea;--cy:#0e7490}}
+:root[data-theme="light"]{--bg:#f6f7f9;--card:#fff;--ink:#0e1626;--mute:#556070;--line:#e1e5ea;--cy:#0e7490}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Arial,sans-serif;margin:0;line-height:1.2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
+.mono{font:400 .85rem "IBM Plex Mono",monospace;color:var(--cy)}
+
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:800 1.05rem Sora,sans-serif;text-decoration:none}.logo span{color:var(--sig)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:.92rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--sig)}
+@media(max-width:760px){nav .logo{display:none}nav ul{gap:16px}}
+
+.hero{padding:72px 0 64px;position:relative;overflow:hidden;
+background-image:linear-gradient(rgba(127,140,160,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(127,140,160,.08) 1px,transparent 1px);background-size:44px 44px}
+.hero::after{content:"";position:absolute;right:-140px;top:-100px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,0,.2),transparent 65%);pointer-events:none}
+.hero .in{position:relative;z-index:1;max-width:780px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.9rem;color:var(--mute);background:var(--card)}
+.pill b{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.hero h1{font-size:clamp(2.8rem,10vw,5.4rem);font-weight:800;letter-spacing:-.03em;margin:22px 0 10px}
+.hero h1 span{color:var(--sig)}
+.role{font:600 clamp(1rem,3vw,1.3rem) Sora,sans-serif;color:var(--cy)}
+.hero p{color:var(--mute);max-width:40em;margin:18px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font:600 1rem Sora,sans-serif;text-decoration:none;background:var(--sig);color:var(--on-sig);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--mute)}
+.trace{display:block;width:100%;height:56px;margin-top:40px}
+.trace path{fill:none;stroke:var(--sig);stroke-width:2.5;stroke-linejoin:round;stroke-dasharray:1500;stroke-dashoffset:1500;animation:draw 2.8s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.trace path{animation:none;stroke-dashoffset:0}.btn{transition:none}html{scroll-behavior:auto}}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat b{display:block;font:800 1.9rem Sora,sans-serif;color:var(--sig)}
+.stat span{color:var(--mute);font-size:.92rem}
+
+section{padding:84px 0 0}
+.sh{margin-bottom:32px}
+.sh h2{font-size:clamp(1.8rem,5vw,2.4rem);font-weight:800;letter-spacing:-.02em;margin-top:6px}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--sig);transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.card h3{font-size:1.1rem;font-weight:600;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:.97rem}
+.ico{font-size:1.7rem;line-height:1;margin-bottom:12px}
+
+.job{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--sig);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+.job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+.job h3{font-size:1.15rem;font-weight:600}
+.job time{color:var(--cy);font-size:.9rem;font-weight:500}
+.job .org{color:var(--mute);font-size:.95rem;margin:2px 0 8px}
+.job ul{margin:0;padding-left:18px;color:var(--mute);font-size:.97rem}
+
+.proj{display:flex;flex-direction:column}
+.proj .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.proj .meta .ico{margin:0}
+.win{display:inline-block;margin:0 0 10px;padding:3px 11px;border-radius:99px;background:rgba(255,196,0,.16);color:var(--sig);font-size:.84rem;font-weight:500}
+:root[data-theme="light"] .win{color:#8a6b00}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .win{color:#8a6b00}}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:16px}
+.tag{padding:3px 11px;border-radius:7px;border:1px solid var(--line);font-size:.8rem;color:var(--mute)}
+.mets{display:flex;flex-wrap:wrap;gap:6px 26px;margin:6px 0 12px}
+.mets b{font:800 1.2rem Sora,sans-serif;color:var(--cy);display:block}
+.mets span{font-size:.8rem;color:var(--mute)}
+
+.pub{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;border-top:5px solid var(--sig)}
+.pub h3{font-size:1.3rem;font-weight:800;margin-bottom:14px}
+.pub p{margin:6px 0;color:var(--mute)}.pub p b{color:var(--ink)}
+.pub .btn{margin-top:14px;padding:10px 20px;font-size:.92rem}
+
+.sk h3{font-size:1rem;margin-bottom:12px}
+.sk .tags{padding:0;margin:0}
+.cert{display:flex;gap:14px;align-items:center;padding:16px 20px}
+.cert .ico{margin:0;font-size:1.5rem}
+.cert h3{font-size:.98rem;margin:0}.cert p{font-size:.85rem}
+.ach{display:flex;gap:16px;padding:20px 22px}
+.ach .ico{margin:0;font-size:1.5rem}
+.ach p{color:var(--ink)}
+.ach p span{color:var(--mute)}
+
+.contact{margin-top:90px;border-top:1px solid var(--line);padding:70px 0 50px;text-align:center;background:var(--card)}
+.contact h2{font-size:clamp(1.8rem,6vw,2.8rem);font-weight:800}
+.contact p{color:var(--mute);margin:12px auto 26px;max-width:32em}
+.contact small{display:block;margin-top:36px;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">kowshick<span>.k</span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#publications">Publications</a></li><li><a href="#skills">Skills</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="in">
+<span class="pill"><b></b>Open to internships and opportunities</span>
+<h1>Kowshick <span>K</span></h1>
+<div class="role">B.E. EEE @ KIT Coimbatore · Electrical · IoT · Embedded</div>
+<p>Electrical engineer who has worked on real factory floors, from motors and control panels to PLCs. I now build IoT systems that make industrial work safer, with research published on IEEE Xplore.</p>
+<div class="btns"><a class="btn" href="#projects">View projects</a><a class="btn alt" href="mailto:kit28.24bee302@gmail.com">Get in touch</a></div>
+</div>
+<svg class="trace" viewBox="0 0 1000 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32 H200 L222 32 L240 6 L262 50 L282 32 H520 L542 32 L560 6 L582 50 L602 32 H820 L842 32 L860 6 L882 50 L902 32 H1000"/></svg>
+<div class="stats" style="margin-top:34px">
+<div class="stat"><b>7.89</b><span>CGPA at KIT</span></div>
+<div class="stat"><b>50+</b><span>Industrial faults fixed</span></div>
+<div class="stat"><b>IEEE</b><span>ICoICI 2026 paper</span></div>
+<div class="stat"><b>4</b><span>Industry placements</span></div>
+</div>
+</div></header>
+
+<main class="wrap">
+<section id="about">
+<div class="sh"><span class="mono">// who I am</span><h2>About Me</h2></div>
+<div class="grid g2">
+<div class="card"><div class="ico">🎓</div><h3>Education</h3><p>B.E. Electrical and Electronics Engineering at KIT, Coimbatore (2025–2028), CGPA 7.89. Before that, a Diploma in EEE at Government Polytechnic College, Perundurai (2021–2024).</p></div>
+<div class="card"><div class="ico">🔌</div><h3>Focus areas</h3><p>Industrial electrical maintenance, control panels, PLC programming, IoT and embedded systems, and live monitoring dashboards for factories.</p></div>
+<div class="card"><div class="ico">🏭</div><h3>Industry background</h3><p>One year as an electrical maintenance technician at SP Apparels, plus training in solar, automation and a sugar mill power plant.</p></div>
+<div class="card"><div class="ico">🔬</div><h3>Research and innovation</h3><p>IEEE-published researcher. Finalist and selected in national challenges including Segue 3.0, L&amp;T Techgium and the IIT Kharagpur Platinum Jubilee Challenge.</p></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="sh"><span class="mono">// where I've worked</span><h2>Experience</h2></div>
+<div class="job"><div class="top"><h3>Industrial Internship</h3><time>May 2026</time></div><div class="org">Sai Thirikshan Engineering (Solar)</div><ul><li>Hands-on training in solar power plant systems and operations.</li><li>Built understanding of renewable energy workflows, safety standards and industrial practices.</li></ul></div>
+<div class="job"><div class="top"><h3>In-Plant Training</h3><time>Dec 2025</time></div><div class="org">Orange Automation &amp; AI Solutions</div><ul><li>Terminal block wiring, control panel assembly and cable harnessing.</li><li>Exposure to smart manufacturing setups and automation panel fabrication.</li></ul></div>
+<div class="job"><div class="top"><h3>Electrical Maintenance Technician (Junior Staff)</h3><time>Jun 2024 – Jul 2025</time></div><div class="org">SP Apparels Ltd.</div><ul><li>Preventive and corrective maintenance on industrial electrical systems, reducing unplanned downtime.</li><li>Diagnosed and resolved 50+ faults across motors, control panels and wiring.</li><li>Redesigned control panel layouts, improving line reliability and safety.</li></ul></div>
+<div class="job"><div class="top"><h3>Internship Trainee, Power Plant</h3><time>Jun 2023</time></div><div class="org">Sakthi Sugars Limited</div><ul><li>Exposure to motors, control panels and power distribution in a large-scale power plant.</li><li>Strengthened knowledge of industrial electrical safety procedures and maintenance workflows.</li></ul></div>
+</section>
+
+<section id="projects">
+<div class="sh"><span class="mono">// what I've built</span><h2>Projects</h2></div>
+<div class="grid g3">
+<article class="card proj"><div class="meta"><div class="ico">🌿</div><span class="mono">2025</span></div><h3>Aero-Liquid 3: Bio-Digital Living Skin for EVs</h3><span class="win">IEEE ICoICI 2026 · IIT Kharagpur Round 2</span>
+<div class="mets"><div><b>4.7°C</b><span>passive cooling</span></div><div><b>38.6</b><span>mW/m² MFC power</span></div><div><b>0</b><span>packets lost, 14 days</span></div></div>
+<p>EV rooftop panel combining a microalgae photobioreactor with a microbial fuel cell and ESP32 IoT monitoring over a 4-sensor MQTT array.</p>
+<div class="tags"><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">IoT</span><span class="tag">Fuel cell</span></div></article>
+
+<article class="card proj"><div class="meta"><div class="ico">🩺</div><span class="mono">2026</span></div><h3>WorkVital: Wearable Health Monitor</h3><span class="win">Segue 3.0 Grand Finalist · L&amp;T Techgium 2026</span>
+<div class="mets"><div><b>₹450</b><span>per unit</span></div><div><b>4</b><span>vitals tracked</span></div></div>
+<p>Low-cost wearable tracking SpO2, heart rate, body temperature and air quality for factory workers. MQTT-to-Firebase pipeline feeds a live safety-officer dashboard with automatic alerts.</p>
+<div class="tags"><span class="tag">MQTT</span><span class="tag">Firebase</span><span class="tag">Wearables</span><span class="tag">Dashboard</span></div></article>
+
+<article class="card proj"><div class="meta"><div class="ico">💧</div><span class="mono">2025</span></div><h3>Smart Industrial Water &amp; Energy Monitoring</h3>
+<p>Low-cost IoT prototype for real-time monitoring of water flow, energy, temperature and pressure in textile processing operations.</p>
+<div class="tags"><span class="tag">IoT</span><span class="tag">Sensors</span><span class="tag">Textile industry</span></div></article>
+</div>
+</section>
+
+<section id="publications">
+<div class="sh"><span class="mono">// research</span><h2>Publications</h2></div>
+<div class="pub"><h3>Aero-Liquid 3 (AL3): A Bio-Integrated Living Roof Panel for Concurrent Thermal Management, Bioelectricity Harvesting, CO2 Sequestration, and GPS-Enabled IoT Monitoring in Electric Vehicles</h3>
+<p><b>Conference:</b> 2026 4th International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)</p>
+<p><b>DOI:</b> 10.1109/ICoICI69824.2026.11724149</p>
+<a class="btn" href="https://doi.org/10.1109/ICoICI69824.2026.11724149" target="_blank" rel="noopener">View on IEEE Xplore ↗</a></div>
+</section>
+
+<section id="skills">
+<div class="sh"><span class="mono">// tools &amp; technologies</span><h2>Technical Skills</h2></div>
+<div class="grid g3">
+<div class="card sk"><h3>Electrical</h3><div class="tags"><span class="tag">Maintenance</span><span class="tag">Control panels</span><span class="tag">PLC (Siemens TIA Portal)</span><span class="tag">Ladder logic</span><span class="tag">Wiring</span><span class="tag">Harnessing</span><span class="tag">Troubleshooting</span></div></div>
+<div class="card sk"><h3>IoT and embedded</h3><div class="tags"><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">Firebase</span><span class="tag">Embedded systems</span></div></div>
+<div class="card sk"><h3>Programming and tools</h3><div class="tags"><span class="tag">Java</span><span class="tag">Base44</span><span class="tag">PipeDream</span></div></div>
+</div>
+<div class="sh" style="margin-top:56px"><span class="mono">// credentials</span><h2>Certifications</h2></div>
+<div class="grid g2">
+<div class="card cert"><div class="ico">☕</div><div><h3>Python &amp; Java Foundation</h3><p>Infosys Springboard</p></div></div>
+<div class="card cert"><div class="ico">🏭</div><div><h3>Industry 4.0 &amp; Industrial IoT</h3><p>NPTEL · scored 75%</p></div></div>
+</div>
+</section>
+
+<section id="achievements">
+<div class="sh"><span class="mono">// wins &amp; recognition</span><h2>Achievements</h2></div>
+<div class="grid">
+<div class="card ach"><div class="ico">📄</div><p><b>IEEE Xplore publication.</b> <span>AL3 paper published at ICoICI 2026.</span></p></div>
+<div class="card ach"><div class="ico">🏆</div><p><b>Grand Finalist, Segue 3.0.</b> <span>Global Design Thinking Challenge, NIET Greater Noida, as Team Vital Tech.</span></p></div>
+<div class="card ach"><div class="ico">🚀</div><p><b>IIT Kharagpur Platinum Jubilee Innovation Challenge.</b> <span>AL3 selected for Round 2. Applied to the Dr. Vidhya Incubation Fund.</span></p></div>
+<div class="card ach"><div class="ico">⚡</div><p><b>L&amp;T Techgium 2026.</b> <span>WorkVital selected.</span></p></div>
+<div class="card ach"><div class="ico">💡</div><p><b>ZUPPE national level hackathon.</b> <span>Chandigarh University, Punjab.</span></p></div>
+</div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+<div class="wrap">
+<span class="mono">// reach out</span>
+<h2>Let’s build something useful</h2>
+<p>Looking for an opportunity in electrical, automation or IoT? I’d love to hear from you.</p>
+<a class="btn" href="mailto:kit28.24bee302@gmail.com">kit28.24bee302@gmail.com</a>
+<small>Designed and built by Kowshick K · 2026</small>
+</div>
+</footer>
+</body>
+</html>
